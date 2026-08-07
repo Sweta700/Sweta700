@@ -83,19 +83,19 @@ Application to manage student records efficiently.
 
 ## 🎯 Career Goals
 
-- 💼 Become a Java Backend Developer
-- 🚀 Build scalable backend applications
-- 🌱 Learn System Design & Microservices
-- 📚 Improve DSA and Problem Solving
-- 🤝 Contribute to Open Source Projects
-
+- Become a Java Backend Developer
+- Master Spring Boot & MongoDB
+- Learn React, TypeScript & Tailwind CSS
+- Build Full Stack Web Applications
+- Improve DSA and Problem Solving
+- Contribute to Open Source Projects
+- Continuously Learn New Technologies
 ---
-
 ## 🌐 Connect With Me
 
 <p align="center">
 
-<a href="[https://www.linkedin.com/in/sweta-maurya-56a838356/)" target="_blank">
+<a href="https://www.linkedin.com/in/sweta-maurya-56a838356/" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
 </a>
 
@@ -103,16 +103,15 @@ Application to manage student records efficiently.
 <img src="https://skillicons.dev/icons?i=gmail" height="50"/>
 </a>
 
-<a href="https://github.com/Sweta700">
+<a href="https://github.com/Sweta700" target="_blank">
 <img src="https://skillicons.dev/icons?i=github" height="50"/>
 </a>
 
-<a href="https://sweta700.github.io/Portfolio/">
+<a href="https://sweta700.github.io/Portfolio/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-Visit-22C55E?style=for-the-badge"/>
 </a>
 
 </p>
-
 ---
 
 ## 💡 Fun Fact
