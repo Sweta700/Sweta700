@@ -9,30 +9,15 @@ Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="
 </p>
 
 ---
+## 💫 About Me
 
-## 👩‍💻 About Me
+💻 Java Backend Developer passionate about building secure and scalable backend applications.
 
-Hi! I'm **Sweta Maurya**, a passionate **BCA Student** from **Deen Dayal Upadhyay University**.
-
-💚 I love building **Java Backend Applications** using **Spring Boot** and **MongoDB**.
-
-🚀 I enjoy solving programming problems and building real-world projects.
-
-🎯 My goal is to become a skilled **Java Backend Developer** and later become a **Full Stack Developer** by learning React, TypeScript and Tailwind CSS.
-
----
-
-## 🌱 Currently Learning
-
-- Java
-- Spring Boot
-- Spring Security
-- REST APIs
-- JWT Authentication
-- MongoDB
-- Git & GitHub
-- Data Structures & Algorithms
-
+- 🎓 BCA Student at Deen Dayal Upadhyay University
+- ☕ Working with Java, Spring Boot, MongoDB and REST APIs
+- 🌱 Currently improving Backend Development skills
+- 🚀 Built projects like Employee Payroll System, Journal App Backend, Secure Password Manager and Student Management System
+- 💼 Looking for Internship and Fresher Opportunities
 ---
 
 ## 💻 Tech Stack
@@ -94,21 +79,6 @@ Application to manage student records efficiently.
 ## 📈 GitHub Activity Graph
 
 [![Sweta's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Sweta700&theme=tokyo-night)](https://github.com/Sweta700)
-
----
-
-## 🎯 Career Goals
-
-- Become a Java Backend Developer
-- Master Spring Boot & MongoDB
-- Learn React
-- Learn TypeScript
-- Learn Tailwind CSS
-- Learn System Design & Microservices
-- Build Full Stack Applications
-- Improve DSA & Problem Solving
-- Contribute to Open Source Projects
-- Keep Learning Every Day
 
 ---
 
